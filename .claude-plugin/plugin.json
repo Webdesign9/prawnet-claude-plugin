@@ -18,7 +18,7 @@
     "citation check",
     "legal research"
   ],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://prawnet.pl/dane/api#mcp",
   "supportUrl": "https://prawnet.pl/kontakt",
   "privacyPolicyUrl": "https://prawnet.pl/polityka-prywatnosci",

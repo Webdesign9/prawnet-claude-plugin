@@ -1,6 +1,6 @@
 ---
 name: kontrahent
-description: Use when the user wants to check a Polish company before signing, paying or suing — by NIP, KRS number or name: who represents it, is it in liquidation or bankruptcy, is it a VAT payer, is a bank account on the VAT white list, has it been in court.
+description: "Use when the user wants to check a Polish company before signing, paying or suing — by NIP, KRS number or name: who represents it, is it in liquidation or bankruptcy, is it a VAT payer, is a bank account on the VAT white list, has it been in court."
 ---
 
 # Sprawdzenie kontrahenta
