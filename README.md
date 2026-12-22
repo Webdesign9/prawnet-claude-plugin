@@ -27,7 +27,7 @@ Plugin for Claude (claude.ai, Claude Desktop / Cowork, Claude Code). It connects
 ## Install
 
 - **claude.ai / Claude Desktop:** find *Prawnet* in the plugin directory and add it.
-- **Claude Code:** `/plugin marketplace add <this repository>`, then `/plugin install prawnet@prawnet`.
+- **Claude Code:** `/plugin marketplace add Webdesign9/prawnet-claude-plugin`, then `/plugin install prawnet@prawnet`.
 - Connector only: add the remote MCP server `https://api.prawnet.pl/mcp`.
 
 ## Sources

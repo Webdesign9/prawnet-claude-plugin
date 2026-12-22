@@ -22,5 +22,6 @@
   "documentationUrl": "https://prawnet.pl/dane/api#mcp",
   "supportUrl": "https://prawnet.pl/kontakt",
   "privacyPolicyUrl": "https://prawnet.pl/polityka-prywatnosci",
-  "termsOfServiceUrl": "https://prawnet.pl/regulamin"
+  "termsOfServiceUrl": "https://prawnet.pl/regulamin",
+  "repository": "https://github.com/Webdesign9/prawnet-claude-plugin"
 }
