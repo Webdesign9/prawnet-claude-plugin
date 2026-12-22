@@ -30,6 +30,12 @@ Plugin for Claude (claude.ai, Claude Desktop / Cowork, Claude Code). It connects
 - **Claude Code:** `/plugin marketplace add Webdesign9/prawnet-claude-plugin`, then `/plugin install prawnet@prawnet`.
 - Connector only: add the remote MCP server `https://api.prawnet.pl/mcp`.
 
+## Links to Prawnet services in answers / Odnośniki do usług Prawnet
+
+Some skills and one MCP prompt (`mapa_sprawy`) end an answer with a link to Prawnet's own paid service: a fixed-price matter review by a lawyer at https://prawnet.pl/zlecenie. Some answers also link to Prawnet's free pages (document templates, the debt recovery path, e-mail alerts on changes in the law). These are Prawnet's own offer, not independent advice. All MCP tools and data are free to use without an account.
+
+Niektóre umiejętności i jeden prompt MCP (`mapa_sprawy`) kończą odpowiedź odnośnikiem do płatnej usługi Prawnet: oceny sprawy przez prawnika za stałą cenę (https://prawnet.pl/zlecenie). Część odpowiedzi zawiera też odnośniki do bezpłatnych stron Prawnet (wzory pism, ścieżka odzyskania długu, powiadomienia e-mail o zmianach przepisów). To oferta Prawnet, a nie niezależna rekomendacja. Narzędzia i dane MCP są bezpłatne i dostępne bez konta.
+
 ## Sources
 
 SAOS, Portal Orzeczeń (Ministry of Justice), Supreme Court repository (repozytorium2.sn.pl), Constitutional Tribunal, UZP/KIO, CBOSA via the JuDDGES dataset (CC BY 4.0), ELI Sejm RP, KRS, Ministry of Finance VAT white list, NBP, EUR-Lex. Supreme Court rulings are processed automatically by Prawnet; the Supreme Court does not endorse Prawnet.
