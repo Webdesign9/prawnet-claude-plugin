@@ -1,0 +1,26 @@
+{
+  "name": "prawnet",
+  "version": "1.0.0",
+  "description": "Polish law from official sources: 3 million court rulings, statutes with wording history, citation checks, court statistics and legal calculators — with skills for verifying citations, contracts, debt recovery, counterparties, case strategy and drafting briefs.",
+  "author": {
+    "name": "Prawnet sp. z o.o.",
+    "email": "info@prawnet.pl",
+    "url": "https://prawnet.pl"
+  },
+  "homepage": "https://prawnet.pl/dane/api",
+  "license": "Proprietary",
+  "keywords": [
+    "law",
+    "Poland",
+    "prawo",
+    "orzeczenia",
+    "court rulings",
+    "citation check",
+    "legal research"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://prawnet.pl/dane/api#mcp",
+  "supportUrl": "https://prawnet.pl/kontakt",
+  "privacyPolicyUrl": "https://prawnet.pl/polityka-prywatnosci",
+  "termsOfServiceUrl": "https://prawnet.pl/regulamin"
+}

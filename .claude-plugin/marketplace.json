@@ -1,0 +1,15 @@
+{
+  "name": "prawnet",
+  "description": "Prawnet: Polish law for Claude — court rulings, statutes, citation checks and legal calculators.",
+  "owner": {
+    "name": "Prawnet sp. z o.o.",
+    "email": "info@prawnet.pl"
+  },
+  "plugins": [
+    {
+      "name": "prawnet",
+      "source": "./",
+      "description": "Polish law: rulings, statutes, citation checks, statistics and calculators"
+    }
+  ]
+}
